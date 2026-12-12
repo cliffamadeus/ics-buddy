@@ -361,12 +361,7 @@ if (isset($_SESSION['user_id'])) {
 
             <div class="grid">
                 <a class="card" href="students.php">
-                    <span class="material-icons" aria-hidden="true">school</span>
-                    <h2>Students</h2>
-                    <p>Add, edit, and manage student accounts.</p>
-                </a>
-                <a class="card" href="evaluation.php">
-                    <span class="material-icons" aria-hidden="true">grading</span>
+                    <span class="material-icons" aria-hidden="true">science-outline</span>
                     <h2>Student Evaluation</h2>
                     <p>Review student profiles, update year levels, and input course grades.</p>
                 </a>
