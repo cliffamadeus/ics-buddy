@@ -135,37 +135,37 @@ $hasFilters = $filterCourse !== '' || $filterYear !== '' || $filterStatus !== ''
         .app-bar .material-icons { font-size: 20px; }
         main { max-width: 1100px; margin: 0 auto; padding: 24px 20px 48px; }
         .tabs { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid var(--border); margin-bottom: 20px; }
-        .tabs a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; font-size: .875rem; font-weight: 500; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; border-radius: var(--radius) var(--radius) 0 0; }
+        .tabs a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; font-size: .875rem; font-weight: 500; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px;   }
         .tabs a:hover { color: var(--text); background: #fafafa; }
         .tabs a.active { color: var(--primary); border-bottom-color: var(--primary); }
         .tabs a .material-icons { font-size: 18px; }
-        .btn { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: .875rem; cursor: pointer; border: none; border-radius: var(--radius); padding: 8px 16px; background: var(--primary); color: #fff; text-decoration: none; transition: opacity .15s ease; }
+        .btn { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: .875rem; cursor: pointer; border: none;   padding: 8px 16px; background: var(--primary); color: #fff; text-decoration: none; transition: opacity .15s ease; }
         .btn:hover { opacity: .9; }
         .btn.secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); box-shadow: var(--shadow); }
         .btn.small { padding: 5px 10px; font-size: .8125rem; }
         .btn .material-icons { font-size: 18px; }
-        .filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px; margin-bottom: 20px; }
+        .filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; background: var(--surface); border: 1px solid var(--border);   box-shadow: var(--shadow); padding: 16px; margin-bottom: 20px; }
         .filters .field { display: flex; flex-direction: column; gap: 6px; min-width: 160px; }
         .filters .field.search { flex: 1 1 220px; }
         .filters label { font-size: .8125rem; font-weight: 500; color: var(--muted); }
-        .filters input, .filters select { font: inherit; font-size: .875rem; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); color: var(--text); }
+        .filters input, .filters select { font: inherit; font-size: .875rem; padding: 8px 12px; border: 1px solid var(--border);   background: var(--surface); color: var(--text); }
         .filters input:focus, .filters select:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 2px rgba(25,118,210,.2); }
         .filters .filter-actions { display: flex; gap: 8px; }
-        .filters .clear { display: inline-flex; align-items: center; gap: 4px; font-size: .875rem; color: var(--muted); text-decoration: none; padding: 8px; border-radius: var(--radius); }
+        .filters .clear { display: inline-flex; align-items: center; gap: 4px; font-size: .875rem; color: var(--muted); text-decoration: none; padding: 8px;   }
         .filters .clear:hover { background: var(--bg); }
         .results-count { font-size: .875rem; color: var(--muted); margin: 0 0 12px; }
-        .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); overflow-x: auto; }
+        .card { background: var(--surface); border: 1px solid var(--border);   box-shadow: var(--shadow); overflow-x: auto; }
         table { width: 100%; border-collapse: collapse; font-size: .875rem; }
         thead th { text-align: left; padding: 12px 16px; font-weight: 500; color: var(--muted); border-bottom: 1px solid var(--border); white-space: nowrap; background: #fafafa; }
         tbody td { padding: 12px 16px; border-bottom: 1px solid var(--border); vertical-align: middle; }
         tbody tr:last-child td { border-bottom: none; }
         tbody tr:hover { background: #fafafa; }
         .empty { padding: 32px 16px; text-align: center; color: var(--muted); }
-        .bookmark-btn { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: none; background: transparent; border-radius: 50%; cursor: pointer; color: var(--muted); text-decoration: none; transition: background .15s ease, color .15s ease; }
+        .bookmark-btn { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: none; background: transparent;   cursor: pointer; color: var(--muted); text-decoration: none; transition: background .15s ease, color .15s ease; }
         .bookmark-btn:hover { background: #f0f0f0; color: var(--primary); }
         .bookmark-btn.active { color: var(--warning); }
         .bookmark-btn.active:hover { color: #c25e00; }
-        .taken-badge { display: inline-flex; align-items: center; gap: 4px; font-size: .6875rem; font-weight: 600; color: var(--muted); background: var(--bg); padding: 4px 8px; border-radius: 999px; white-space: nowrap; }
+        .taken-badge { display: inline-flex; align-items: center; gap: 4px; font-size: .6875rem; font-weight: 600; color: var(--muted); background: var(--bg); padding: 4px 8px;   white-space: nowrap; }
     </style>
 </head>
 <body>

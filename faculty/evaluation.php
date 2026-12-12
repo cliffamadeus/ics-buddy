@@ -258,30 +258,30 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
         
         main { flex: 1; display: flex; flex-direction: column; min-height: 0; width: 100%; max-width: 1100px; margin: 0 auto; padding: 16px 20px; }
         
-        .btn { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: .875rem; cursor: pointer; border: none; border-radius: var(--radius); padding: 8px 16px; background: var(--primary); color: #fff; text-decoration: none; transition: opacity .15s ease; }
+        .btn { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: .875rem; cursor: pointer; border: none;   padding: 8px 16px; background: var(--primary); color: #fff; text-decoration: none; transition: opacity .15s ease; }
         .btn:hover { opacity: .9; }
         .btn.secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); box-shadow: var(--shadow); }
         .btn.small { padding: 5px 10px; font-size: .8125rem; }
         .btn .material-icons { font-size: 18px; }
         
         .tabs { flex-shrink: 0; display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
-        .tabs a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; font-size: .875rem; font-weight: 500; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; border-radius: var(--radius) var(--radius) 0 0; }
+        .tabs a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; font-size: .875rem; font-weight: 500; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px;   }
         .tabs a:hover { color: var(--text); background: #fafafa; }
         .tabs a.active { color: var(--primary); border-bottom-color: var(--primary); }
         .tabs a .material-icons { font-size: 18px; }
         
-        .card { flex-shrink: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px 24px; margin-bottom: 16px; }
+        .card { flex-shrink: 0; background: var(--surface); border: 1px solid var(--border);   box-shadow: var(--shadow); padding: 16px 24px; margin-bottom: 16px; }
         .student-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
         .student-id { display: flex; flex-direction: column; gap: 2px; }
         .student-id .name { font-size: 1.125rem; font-weight: 500; }
         .student-id .meta { font-size: .8125rem; color: var(--muted); }
         .year-form { display: flex; align-items: center; gap: 8px; }
-        .year-form select { font: inherit; font-size: .875rem; padding: 6px 10px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); color: var(--text); }
+        .year-form select { font: inherit; font-size: .875rem; padding: 6px 10px; border: 1px solid var(--border);   background: var(--surface); color: var(--text); }
         .year-form select:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 2px rgba(25,118,210,.2); }
         
         /* Scrollable Content Area */
         .content-area { flex: 1; min-height: 0; display: flex; flex-direction: column; }
-        .table-scroll { flex: 1; min-height: 0; overflow-y: auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); margin-bottom: 16px; padding-bottom: 20px; }
+        .table-scroll { flex: 1; min-height: 0; overflow-y: auto; background: var(--surface); border: 1px solid var(--border);   box-shadow: var(--shadow); margin-bottom: 16px; padding-bottom: 20px; }
         
         table { width: 100%; border-collapse: collapse; font-size: .8125rem; table-layout: fixed; }
         thead th { text-align: left; padding: 12px 16px; font-weight: 500; color: var(--muted); border-bottom: 1px solid var(--border); white-space: nowrap; background: #fafafa; width: 20%; position: sticky; top: 0; z-index: 2; }
@@ -290,13 +290,13 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
         tbody tr:hover { background: #fafafa; }
         .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .75rem; }
         .empty-row td, .empty-state { text-align: center; padding: 40px 16px; color: var(--muted); }
-        .empty-state { background: var(--surface); border: 1px dashed var(--border); border-radius: var(--radius); }
+        .empty-state { background: var(--surface); border: 1px dashed var(--border);   }
         .empty-state .material-icons { font-size: 40px; color: #bdbdbd; display: block; margin: 0 auto 8px; }
         
         .group-header { display: flex; align-items: center; justify-content: space-between; background: #f5f5f5; border: 1px solid var(--border); border-bottom: none; padding: 10px 16px; font-size: .8125rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-top: 16px; }
         .group-header:first-child { margin-top: 0; }
         
-        .grade-input { width: 100%; max-width: 80px; font: inherit; font-size: .875rem; text-align: center; font-weight: 600; padding: 6px 8px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); color: var(--text); }
+        .grade-input { width: 100%; max-width: 80px; font: inherit; font-size: .875rem; text-align: center; font-weight: 600; padding: 6px 8px; border: 1px solid var(--border);   background: var(--surface); color: var(--text); }
         .grade-input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 2px rgba(25,118,210,.2); }
         .status { font-size: .75rem; font-weight: 600; white-space: nowrap; }
         .status.passed { color: var(--success); }
@@ -305,13 +305,13 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
         .status.ungraded { color: var(--muted); font-style: italic; font-weight: 400; }
         
         /* FAB */
-        .fab { position: fixed; bottom: 30px; right: 30px; display: flex; align-items: center; gap: 8px; background: var(--primary); color: white; border: none; border-radius: 50px; padding: 14px 24px; font-size: 1rem; font-weight: 600; cursor: pointer; box-shadow: 0 4px 12px rgba(25,118,210,.4); z-index: 1000; transition: transform .15s ease, box-shadow .15s ease; }
+        .fab { position: fixed; bottom: 30px; right: 30px; display: flex; align-items: center; gap: 8px; background: var(--primary); color: white; border: none;   padding: 14px 24px; font-size: 1rem; font-weight: 600; cursor: pointer; box-shadow: 0 4px 12px rgba(25,118,210,.4); z-index: 1000; transition: transform .15s ease, box-shadow .15s ease; }
         .fab:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(25,118,210,.5); }
         .fab .material-icons { font-size: 22px; }
         
         /* Course Plan Styles */
         .plan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; padding: 16px; }
-        .plan-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; height: fit-content; }
+        .plan-card { background: var(--surface); border: 1px solid var(--border);   box-shadow: var(--shadow); overflow: hidden; height: fit-content; }
         .plan-card-header { background: #fafafa; padding: 12px 16px; border-bottom: 1px solid var(--border); font-weight: 600; display: flex; justify-content: space-between; }
         .plan-list { list-style: none; margin: 0; padding: 0; }
         .plan-list li { padding: 12px 16px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
@@ -320,7 +320,7 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
         .plan-subject { display: flex; flex-direction: column; }
         .plan-code { font-weight: bold; font-family: ui-monospace, monospace; font-size: .8125rem; }
         .plan-title { font-size: .75rem; color: var(--muted); }
-        .badge { display: inline-block; padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: bold; text-transform: uppercase; }
+        .badge { display: inline-block; padding: 2px 6px;   font-size: 10px; font-weight: bold; text-transform: uppercase; }
         .badge-core { background: #ffecb3; color: #ff8f00; }
         .badge-major { background: #bbdefb; color: #1565c0; }
         .badge-gen { background: #e0e0e0; color: #616161; }
