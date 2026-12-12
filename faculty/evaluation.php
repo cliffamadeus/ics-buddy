@@ -206,7 +206,7 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
         }
 
         .app-bar a:hover { text-decoration: underline; }
-        .app-bar a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px;   }
+        .app-bar a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
         .app-bar .material-icons { font-size: 20px; }
 
         main {
@@ -224,7 +224,7 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
             font-size: .875rem;
             cursor: pointer;
             border: none;
-             
+            border-radius: var(--radius);
             padding: 8px 16px;
             background: var(--primary);
             color: #fff;
@@ -256,7 +256,7 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
             gap: 12px;
             background: var(--surface);
             border: 1px solid var(--border);
-             
+            border-radius: var(--radius);
             box-shadow: var(--shadow);
             padding: 16px;
             margin-bottom: 16px;
@@ -280,7 +280,7 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
             font-size: .875rem;
             padding: 8px 12px;
             border: 1px solid var(--border);
-             
+            border-radius: var(--radius);
             background: var(--surface);
             color: var(--text);
         }
@@ -295,7 +295,7 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
         .card {
             background: var(--surface);
             border: 1px solid var(--border);
-             
+            border-radius: var(--radius);
             box-shadow: var(--shadow);
             padding: 24px;
             margin-bottom: 16px;
@@ -315,7 +315,7 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
         .table-card {
             background: var(--surface);
             border: 1px solid var(--border);
-             
+            border-radius: var(--radius);
             box-shadow: var(--shadow);
             overflow-x: auto;
         }
@@ -324,6 +324,7 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
             width: 100%;
             border-collapse: collapse;
             font-size: .8125rem;
+            table-layout: fixed; /* Enforces equal column distribution */
         }
 
         thead th {
@@ -334,12 +335,14 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
             border-bottom: 1px solid var(--border);
             white-space: nowrap;
             background: #fafafa;
+            width: 20%; /* Divides 5 columns equally */
         }
 
         tbody td {
             padding: 10px 16px;
             border-bottom: 1px solid var(--border);
             vertical-align: middle;
+            word-wrap: break-word; /* Prevents long titles from breaking layout */
         }
 
         tbody tr:last-child td { border-bottom: none; }
@@ -358,7 +361,7 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
         .empty-state {
             background: var(--surface);
             border: 1px dashed var(--border);
-             
+            border-radius: var(--radius);
         }
 
         .empty-state .material-icons {
@@ -397,7 +400,7 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
             font-size: .875rem;
             padding: 6px 10px;
             border: 1px solid var(--border);
-             
+            border-radius: var(--radius);
             background: var(--surface);
             color: var(--text);
         }
@@ -415,7 +418,7 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
             justify-content: space-between;
             background: #f5f5f5;
             border: 1px solid var(--border);
-             
+            border-radius: var(--radius) var(--radius) 0 0;
             padding: 10px 16px;
             font-size: .8125rem;
             font-weight: 600;
@@ -434,14 +437,15 @@ $yearLevels = ['1st Year', '2nd Year', '3rd Year', '4th Year'];
         }
 
         .grade-input {
-            width: 80px;
+            width: 100%;
+            max-width: 80px;
             font: inherit;
             font-size: .875rem;
             text-align: center;
             font-weight: 600;
             padding: 6px 8px;
             border: 1px solid var(--border);
-             
+            border-radius: var(--radius);
             background: var(--surface);
             color: var(--text);
         }
